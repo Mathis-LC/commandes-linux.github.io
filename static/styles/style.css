@@ -24,9 +24,6 @@ abbr {
   text-decoration: none;
 }
 
-code {
-  color: var(--bulma-success) !important;
-}
 
 /* Ce CSS permet de personnaliser la couleur du bouton du menu mobile et de conserver cette couleur au survol et lorsque le menu est ouvert. */
 
