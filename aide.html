@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,32 +39,34 @@
             </nav>
         </header>
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>apropos</code></td>
-                        <td>Recherche les pages de manuel contenant le mot-clé dans leur champ de description et retourne les mêmes informations que la commande man -k</td>
-                    </tr>
-                    <tr>
-                        <td><code>info</code></td>
-                        <td>Un moyen pour trouver des informations d'aide</td>
-                    </tr>
-                    <tr>
-                        <td><code>man</code></td>
-                        <td>Formate et affiche les pages du manuel en ligne</td>
-                    </tr>
-                    <tr>
-                        <td><code>whatis</code></td>
-                        <td>Recherche les fichiers de pages de manuel correspondant au mot-clé</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>apropos</code></td>
+                            <td>Recherche les pages de manuel contenant le mot-clé dans leur champ de description et retourne les mêmes informations que la commande <i>man -k</i></td>
+                        </tr>
+                        <tr>
+                            <td><code>info</code></td>
+                            <td>Un moyen pour trouver des informations d'aide</td>
+                        </tr>
+                        <tr>
+                            <td><code>man</code></td>
+                            <td>Formate et affiche les pages du manuel en ligne</td>
+                        </tr>
+                        <tr>
+                            <td><code>whatis</code></td>
+                            <td>Recherche les fichiers de pages de manuel correspondant au mot-clé</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </main>
     </body>
 </html>

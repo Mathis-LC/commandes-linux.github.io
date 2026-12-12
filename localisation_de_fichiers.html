@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,36 +39,38 @@
             </nav>
         </header>        
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>cut</code></td>
-                        <td>Extrait des sections à partir de chaque ligne d'un fichier ou d'une entrée standard</td>
-                    </tr>
-                    <tr>
-                        <td><code>find</code></td>
-                        <td>Recherche dans toute l'arborescence d'un système de fichiers, à partir d'un point donné, les fichiers correspondant à l'expression régulière passée en paramètre</td>
-                    </tr>
-                    <tr>
-                        <td><code>grep</code></td>
-                        <td>Recherche dans les fichiers nommés dans la ligne de commande les lignes qui contiennent l'expression régulière spécifiée</td>
-                    </tr>
-                    <tr>
-                        <td><code>locate</code></td>
-                        <td>Recherche une base de données de fichiers système préinstallée pour retrouver rapidement un fichier.</td>
-                    </tr>
-                    <tr>
-                        <td><code>which</code></td>
-                        <td>Affiche le chemin complet d'accès à une commande</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>cut</code></td>
+                            <td>Extrait des sections à partir de chaque ligne d'un fichier ou d'une entrée standard</td>
+                        </tr>
+                        <tr>
+                            <td><code>find</code></td>
+                            <td>Recherche dans toute l'arborescence d'un système de fichiers, à partir d'un point donné, les fichiers correspondant à l'expression régulière passée en paramètre</td>
+                        </tr>
+                        <tr>
+                            <td><code>grep</code></td>
+                            <td>Recherche dans les fichiers nommés dans la ligne de commande les lignes qui contiennent l'expression régulière spécifiée</td>
+                        </tr>
+                        <tr>
+                            <td><code>locate</code></td>
+                            <td>Recherche une base de données de fichiers système préinstallée pour retrouver rapidement un fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>which</code></td>
+                            <td>Affiche le chemin complet d'accès à une commande</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </main>
     </body>
 </html>

@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,60 +39,62 @@
             </nav>
         </header>        
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>cd</code></td>
-                        <td>Permet de se déplacer dans la structure arborescente du système et de changer le répertoire de travail courant</td>
-                    </tr>
-                    <tr>
-                        <td><code>cp</code></td>
-                        <td>Permet de copier des fichiers et des répertoires</td>
-                    </tr>
-                    <tr>
-                        <td><code>df</code></td>
-                        <td>Affiche l'espace disque utilisé et est disponible pour tous les systèmes de fichiers montés</td>
-                    </tr>
-                    <tr>
-                        <td><code>du</code></td>
-                        <td>Retourne la quantité d'espace disque occupé par chaque fichier.</td>
-                    </tr>
-                    <tr>
-                        <td><code>ln</code></td>
-                        <td>Crée un lien avec une cible spécifiée ; des liens logiciels et matériels peuvent être créés pour pointer vers le même fichier</td>
-                    </tr>
-                    <tr>
-                        <td><code>ls</code></td>
-                        <td>Liste les informations concernant le contenu du répertoire en cours ou du répertoire spécifié</td>
-                    </tr>
-                    <tr>
-                        <td><code>mkdir</code></td>
-                        <td>Créer un nouveau répertoire</td>
-                    </tr>
-                    <tr>
-                        <td><code>mv</code></td>
-                        <td>Renomme ou déplace un ou plusieurs fichiers ou répertoires</td>
-                    </tr>
-                    <tr>
-                        <td><code>pwd</code></td>
-                        <td>Affiche le chemin d'accès du répertoire de travail en cours</td>
-                    </tr>
-                    <tr>
-                        <td><code>rm</code></td>
-                        <td>Supprime des fichiers et/ou des répertoires</td>
-                    </tr>
-                    <tr>
-                        <td><code>rmdir</code></td>
-                        <td>Supprime des répertoires vides</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>cd</code></td>
+                            <td>Permet de se déplacer dans la structure arborescente du système et de changer le répertoire de travail courant</td>
+                        </tr>
+                        <tr>
+                            <td><code>cp</code></td>
+                            <td>Permet de copier des fichiers et des répertoires</td>
+                        </tr>
+                        <tr>
+                            <td><code>df</code></td>
+                            <td>Affiche l'espace disque utilisé et est disponible pour tous les systèmes de fichiers montés</td>
+                        </tr>
+                        <tr>
+                            <td><code>du</code></td>
+                            <td>Retourne la quantité d'espace disque occupé par chaque fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>ln</code></td>
+                            <td>Crée un lien avec une cible spécifiée ; des liens logiciels et matériels peuvent être créés pour pointer vers le même fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>ls</code></td>
+                            <td>Liste les informations concernant le contenu du répertoire en cours ou du répertoire spécifié</td>
+                        </tr>
+                        <tr>
+                            <td><code>mkdir</code></td>
+                            <td>Créer un nouveau répertoire</td>
+                        </tr>
+                        <tr>
+                            <td><code>mv</code></td>
+                            <td>Renomme ou déplace un ou plusieurs fichiers ou répertoires</td>
+                        </tr>
+                        <tr>
+                            <td><code>pwd</code></td>
+                            <td>Affiche le chemin d'accès du répertoire de travail en cours</td>
+                        </tr>
+                        <tr>
+                            <td><code>rm</code></td>
+                            <td>Supprime des fichiers et/ou des répertoires</td>
+                        </tr>
+                        <tr>
+                            <td><code>rmdir</code></td>
+                            <td>Supprime des répertoires vides</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>            
         </main>
     </body>
 </html>

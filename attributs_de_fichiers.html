@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,44 +39,46 @@
             </nav>
         </header>
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>chgrp</code></td>
-                        <td>Permet de changer le groupe propriétaire d'un fichier</td>
-                    </tr>
-                    <tr>
-                        <td><code>chmod</code></td>
-                        <td>Permet de modifier les permissons des fichiers et des dossiers</td>
-                    </tr>
-                    <tr>
-                        <td><code>chown</code></td>
-                        <td>Change le propriétaire d'un fichier</td>
-                    </tr>
-                    <tr>
-                        <td><code>file</code></td>
-                        <td>Effectue des tests afin de déterminer le type d'un fichier. Cette commande est pratique pour vérifier si un fichier est encodé en ASCII avant de l'afficher à l'écran.</td>
-                    </tr>
-                    <tr>
-                        <td><code>stat</code></td>
-                        <td>Affiche le contenu des métadonnées d'un fichier</td>
-                    </tr>
-                    <tr>
-                        <td><code>touch</code></td>
-                        <td>Permet de créer un fichier vide</td>
-                    </tr>
-                    <tr>
-                        <td><code>wc</code></td>
-                        <td>Affiche le nombre d'octets, de mots et de lignes d'un fichier</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>chgrp</code></td>
+                            <td>Permet de changer le groupe propriétaire d'un fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>chmod</code></td>
+                            <td>Permet de modifier les permissons des fichiers et des dossiers</td>
+                        </tr>
+                        <tr>
+                            <td><code>chown</code></td>
+                            <td>Change le propriétaire d'un fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>file</code></td>
+                            <td>Effectue des tests afin de déterminer le type d'un fichier. Cette commande est pratique pour vérifier si un fichier est encodé en ASCII avant de l'afficher à l'écran</td>
+                        </tr>
+                        <tr>
+                            <td><code>stat</code></td>
+                            <td>Affiche le contenu des métadonnées d'un fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>touch</code></td>
+                            <td>Permet de créer un fichier vide</td>
+                        </tr>
+                        <tr>
+                            <td><code>wc</code></td>
+                            <td>Affiche le nombre d'octets, de mots et de lignes d'un fichier</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>            
         </main>
     </body>
 </html>

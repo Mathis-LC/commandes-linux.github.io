@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">        
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>       
         <script src="./static/scripts/navbar-indicator.js" defer></script>        
@@ -39,36 +39,38 @@
             </nav>
         </header>        
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>cat</code></td>
-                        <td>Affiche le contenu d'un fichier</td>
-                    </tr>
-                    <tr>
-                        <td><code>head</code></td>
-                        <td>Affiche les <i>n</i> premières lignes d'un fichier / la valeur par défaut est de 10 lignes</td>
-                    </tr>
-                    <tr>
-                        <td><code>less</code></td>
-                        <td>Visualisuer de fichiers offrant plus de souplesse que <i>more</i> / Elle notamment permet une pagination descendante</td>
-                    </tr>
-                    <tr>
-                        <td><code>more</code></td>
-                        <td>Pagine l'affichage de fichiers texte sur la sortie standard / la commande <i>less</i> est plus fréquemment utilisé</td>
-                    </tr>
-                    <tr>
-                        <td><code>tail</code></td>
-                        <td>Affiche les <i>n</i> dernières lignes d'un fichier / la valeur par défaut est de 10 lignes</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>cat</code></td>
+                            <td>Affiche le contenu d'un fichier</td>
+                        </tr>
+                        <tr>
+                            <td><code>head</code></td>
+                            <td>Affiche les <i>n</i> premières lignes d'un fichier / la valeur par défaut est de 10 lignes</td>
+                        </tr>
+                        <tr>
+                            <td><code>less</code></td>
+                            <td>Visualisuer de fichiers offrant plus de souplesse que <i>more</i> / Elle notamment permet une pagination descendante</td>
+                        </tr>
+                        <tr>
+                            <td><code>more</code></td>
+                            <td>Pagine l'affichage de fichiers texte sur la sortie standard / la commande <i>less</i> est plus fréquemment utilisé</td>
+                        </tr>
+                        <tr>
+                            <td><code>tail</code></td>
+                            <td>Affiche les <i>n</i> dernières lignes d'un fichier / la valeur par défaut est de 10 lignes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </main>
     </body>
 </html>

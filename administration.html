@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,28 +39,30 @@
             </nav> 
         </header>
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>passwd</code></td>
-                        <td>Utilitaire permettant à un utilisateur de modifier son mot de passe</td>
-                    </tr>
-                    <tr>
-                        <td><code>su</code></td>
-                        <td>Substituer l'Utilisateur : Permet de changer d'utilisateur</td>
-                    </tr>
-                    <tr>
-                        <td><code>sudo</code></td>
-                        <td>Exécute une commande avec les privilèges d'un autre utilisateur (par défaut, root) en demandant le mot de passe de l'utilisateur courant, et non celui de root</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">            
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>passwd</code></td>
+                            <td>Utilitaire permettant à un utilisateur de modifier son mot de passe</td>
+                        </tr>
+                        <tr>
+                            <td><code>su</code></td>
+                            <td>Substituer l'Utilisateur : Permet de changer d'utilisateur</td>
+                        </tr>
+                        <tr>
+                            <td><code>sudo</code></td>
+                            <td>Exécute une commande avec les privilèges d'un autre utilisateur (par défaut, root) en demandant le mot de passe de l'utilisateur courant, et non celui de root</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>            
         </main>
     </body>
 </html>

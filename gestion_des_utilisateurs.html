@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Commandes Linux</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -39,44 +39,46 @@
             </nav> 
         </header>
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th class="has-text-centered">Commande</th>
-                        <th class="has-text-centered">Utilité</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>groups</code></td>
-                        <td>Affiche les groupes auxquels appartient l'utilisateur courant</td>
-                    </tr>
-                    <tr>
-                        <td><code>groupadd</code></td>
-                        <td>Permet de créer un nouveau groupe</td>
-                    </tr>
-                    <tr>
-                        <td><code>groupdel</code></td>
-                        <td>Permet de supprimer un groupe existant</td>
-                    </tr>
-                    <tr>
-                        <td><code>useradd</code></td>
-                        <td>Permet de créer un nouvel utilisateur en ligne de commande</td>
-                    </tr>
-                    <tr>
-                        <td><code>adduser</code></td>
-                        <td>Permet de créer simplement un nouvel utilisateur</td>
-                    </tr>
-                    <tr>
-                        <td><code>userdel</code></td>
-                        <td>Permet de supprimer un utilisateur existant</td>
-                    </tr>
-                    <tr>
-                        <td><code>usermod</code></td>
-                        <td>Permet de modifier les permissions d'un utilisateur</td>
-                    </tr>
-                </tbody>
-            </table>   
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Commande</th>
+                            <th class="has-text-centered">Utilité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>groups</code></td>
+                            <td>Affiche les groupes auxquels appartient l'utilisateur courant</td>
+                        </tr>
+                        <tr>
+                            <td><code>groupadd</code></td>
+                            <td>Permet de créer un nouveau groupe</td>
+                        </tr>
+                        <tr>
+                            <td><code>groupdel</code></td>
+                            <td>Permet de supprimer un groupe existant</td>
+                        </tr>
+                        <tr>
+                            <td><code>useradd</code></td>
+                            <td>Permet de créer un nouvel utilisateur en ligne de commande</td>
+                        </tr>
+                        <tr>
+                            <td><code>adduser</code></td>
+                            <td>Permet de créer simplement un nouvel utilisateur</td>
+                        </tr>
+                        <tr>
+                            <td><code>userdel</code></td>
+                            <td>Permet de supprimer un utilisateur existant</td>
+                        </tr>
+                        <tr>
+                            <td><code>usermod</code></td>
+                            <td>Permet de modifier les permissions d'un utilisateur</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>               
         </main>
     </body>
 </html>
