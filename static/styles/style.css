@@ -20,6 +20,7 @@ td {
 }
 
 abbr {
+  color: var(--bulma-warning);
   cursor: help;
   text-decoration: none;
 }
